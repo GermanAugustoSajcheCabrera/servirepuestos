@@ -4,274 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Servi-Repuestos, S.A. | Repuestos automotrices en Guatemala</title>
-<meta name="description" content="Repuestos automotrices en Guatemala: frenos, suspensión, motor, clutch, sistema eléctrico y más para las principales marcas. Cotiza tu repuesto por WhatsApp. Nuestro servicio hace la diferencia.">
-<meta name="theme-color" content="#C8161D">
+<meta name="description" content="Repuestos automotrices en Guatemala: frenos, suspensión, motor, clutch, sistema eléctrico y más. 6 sucursales. Cotiza por WhatsApp. Nuestro servicio hace la diferencia.">
+<meta name="theme-color" content="#03265E">
 <meta property="og:title" content="Servi-Repuestos, S.A. | Repuestos automotrices en Guatemala">
-<meta property="og:description" content="Cotiza el repuesto correcto para tu vehículo por WhatsApp. Nuestro servicio hace la diferencia.">
+<meta property="og:description" content="Repuestos automotrices en Guatemala: frenos, suspensión, motor, clutch, sistema eléctrico y más. 6 sucursales. Cotiza por WhatsApp. Nuestro servicio hace la diferencia.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_GT">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23C8161D'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='30' text-anchor='middle' fill='white' font-style='italic'%3ESR%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --red:#C8161D; --red2:#E3262D; --red-dark:#8F0F14; --ink:#121418; --char:#1B1E24; --char2:#252932;
-  --gray:#5E6470; --line:#E4E6EA; --bg:#F5F6F8; --white:#fff; --yellow:#FFC21A;
-  --display:"Oswald","Arial Narrow",sans-serif; --sans:"Inter",system-ui,sans-serif; --r:14px; --max:1200px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:120px}
-body{font-family:var(--sans);color:var(--ink);background:var(--white);font-size:15.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit;color:inherit}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:var(--display);font-weight:700;text-transform:uppercase;line-height:1.05;letter-spacing:.01em}
-h2{font-size:clamp(30px,4vw,44px)}
-h2 .hl{color:var(--red)}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
-.kicker::before{content:"";width:22px;height:3px;background:currentColor;transform:skewX(-20deg)}
-.lead{color:var(--gray);font-size:16px;max-width:620px}
-section{padding:86px 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:8px;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;border:2px solid transparent;cursor:pointer;transition:.2s;white-space:nowrap}
-.btn svg{width:18px;height:18px;flex:none}
-.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-dark)}
-.btn-wa{background:#25D366;color:#fff}.btn-wa:hover{background:#1DB954}
-.btn-light{background:#fff;color:var(--ink)}.btn-light:hover{background:#f0f0f0}
-.btn-outline{border-color:currentColor}.btn-outline:hover{background:rgba(255,255,255,.12)}
-
-/* top bar + header */
-.topbar{background:var(--ink);color:#C9CCD3;font-size:12.5px}
-.topbar .wrap{display:flex;justify-content:space-between;gap:16px;height:36px;align-items:center}
-.topbar .items{display:flex;gap:22px}
-.topbar span{display:inline-flex;gap:7px;align-items:center}
-.topbar svg{width:14px;height:14px;color:var(--red2)}
-header{position:sticky;top:0;z-index:50;background:var(--red);box-shadow:0 2px 14px rgba(0,0,0,.18)}
-header::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(0,0,0,.05) 46px 92px);pointer-events:none}
-header .wrap{position:relative;display:flex;align-items:center;gap:26px;height:78px}
-.brand img{height:46px;width:auto}
-nav.main{display:flex;gap:4px;margin-left:auto}
-nav.main a{color:#fff;font-family:var(--display);font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;border-radius:6px;transition:.2s}
-nav.main a:hover{background:rgba(0,0,0,.18)}
-header .btn-light{padding:11px 18px;font-size:13px}
-header .btn-light svg{color:#25D366}
-.menu-btn{display:none;background:none;border:0;color:#fff;width:44px;height:44px;margin-left:auto;cursor:pointer}
-.menu-btn svg{width:28px;height:28px}
-
-/* hero slider */
-.slider{position:relative;background:var(--ink);overflow:hidden;color:#fff;user-select:none}
-.track{display:flex;transition:transform .7s cubic-bezier(.65,0,.35,1)}
-.slide{min-width:100%;position:relative;height:clamp(440px,52vw,560px);display:flex;align-items:center;overflow:hidden}
-.slide .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.slide .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,15,18,.95) 0%,rgba(14,15,18,.82) 38%,rgba(14,15,18,.15) 72%,transparent)}
-.slide .stripe{position:absolute;top:0;bottom:0;left:48%;width:120px;background:var(--red);transform:skewX(-18deg);opacity:.92;mix-blend-mode:multiply}
-.slide .stripe2{position:absolute;top:0;bottom:0;left:calc(48% + 140px);width:22px;background:var(--red2);transform:skewX(-18deg);opacity:.85}
-.slide .content{position:relative;z-index:2;max-width:620px}
-.slide .tag{display:inline-block;background:var(--red);font-family:var(--display);font-size:14px;letter-spacing:.12em;padding:6px 14px;transform:skewX(-12deg);margin-bottom:18px}
-.slide .tag span{display:inline-block;transform:skewX(12deg)}
-.slide h1,.slide h2{font-size:clamp(38px,5.6vw,68px);margin-bottom:16px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
-.slide h1 em,.slide h2 em{font-style:normal;color:var(--red2)}
-.slide p{font-size:17px;color:#D6D8DE;max-width:500px;margin-bottom:28px}
-.slide .ctas{display:flex;gap:12px;flex-wrap:wrap}
-/* promo slide with product cards */
-.slide.promo{background:radial-gradient(circle at 75% 50%,#E3262D 0%,#B3121A 45%,#6E0A0E 100%)}
-.slide.promo .shade{background:linear-gradient(90deg,rgba(18,10,10,.55),transparent 60%)}
-.promo-products{position:absolute;right:4%;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:repeat(2,170px);gap:16px;z-index:1}
-.promo-products div{background:#fff;border-radius:14px;padding:12px;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
-.promo-products div:nth-child(2){transform:translateY(26px)}
-.promo-products div:nth-child(4){transform:translateY(26px)}
-.promo-products img{width:100%;aspect-ratio:1;object-fit:contain}
-.big-off{font-family:var(--display);font-size:clamp(70px,9vw,120px);line-height:.9;color:var(--yellow);display:flex;align-items:flex-start;gap:6px;margin:4px 0 12px}
-.big-off small{font-size:.32em;line-height:1.1;color:#fff;margin-top:.35em}
-.arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(4px);transition:.2s}
-.arrow:hover{background:var(--red)}
-.arrow svg{width:22px;height:22px}
-.arrow.prev{left:18px}.arrow.next{right:18px}
-.dots{position:absolute;bottom:20px;left:0;right:0;display:flex;justify-content:center;gap:10px;z-index:5}
-.dots button{width:12px;height:12px;border-radius:999px;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0;transition:all .35s;position:relative;overflow:hidden}
-.dots button.on{width:42px;background:rgba(255,255,255,.35)}
-.dots button.on::after{content:"";position:absolute;inset:0;background:#fff;transform-origin:left;animation:fill var(--dur,5.5s) linear forwards}
-.slider.paused .dots button.on::after{animation-play-state:paused}
-@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-
-/* quote bar */
-.quote{background:var(--char);color:#fff;padding:46px 0 50px;position:relative}
-.quote::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 60px,rgba(255,255,255,.02) 60px 120px)}
-.quote .wrap{position:relative}
-.quote h2{font-size:clamp(26px,3.2vw,36px);font-style:italic}
-.quote .sub{color:#AEB3BD;font-size:14px;margin:6px 0 22px}
-.qform{display:grid;grid-template-columns:repeat(4,1fr) 1.4fr auto;gap:12px;align-items:end}
-.qform label{display:block;font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#C9CCD3;margin-bottom:6px}
-.qform input,.qform select{width:100%;height:48px;border-radius:8px;border:1px solid #3A3F4A;background:#fff;color:var(--ink);padding:0 12px;font-size:15px;appearance:none;-webkit-appearance:none}
-.qform select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23121418' stroke-width='1.8'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px}
-.qform input:focus,.qform select:focus{outline:3px solid rgba(227,38,45,.45);outline-offset:1px}
-.qform .btn{height:48px}
-.qform .field.bad input,.qform .field.bad select{border-color:var(--red2);box-shadow:0 0 0 2px var(--red2)}
-.qform .extra{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 2fr;gap:12px}
-.quote .note{font-size:13px;color:#AEB3BD;margin-top:14px;display:flex;gap:8px;align-items:center}
-.quote .note svg{width:16px;height:16px;color:#25D366}
-
-/* categories */
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:36px}
-.head h2{margin-top:10px}
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.cat{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3.4;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;isolation:isolate;box-shadow:0 10px 26px -18px rgba(0,0,0,.6)}
-.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
-.cat::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.05) 25%,rgba(10,10,12,.88))}
-.cat:hover img{transform:scale(1.06)}
-.cat h3{font-size:24px}
-.cat p{font-size:13px;color:#D3D6DC;margin:4px 0 12px}
-.cat .go{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--red);padding:8px 12px;border-radius:6px;align-self:flex-start;transition:.2s}
-.cat:hover .go{background:#25D366}
-.cat .go svg{width:14px;height:14px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.chips a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500;transition:.2s}
-.chips a:hover{border-color:var(--red);color:var(--red)}
-
-/* promos */
-.promos{background:var(--bg)}
-.promo-band{border-radius:20px;overflow:hidden;background:linear-gradient(110deg,#8F0F14,#C8161D 55%,#E3262D);color:#fff;display:grid;grid-template-columns:1.1fr .9fr;position:relative}
-.promo-band::after{content:"";position:absolute;right:30%;top:0;bottom:0;width:90px;background:rgba(255,255,255,.08);transform:skewX(-18deg)}
-.promo-band .txt{padding:44px 44px;position:relative;z-index:1}
-.promo-band .kicker{color:var(--yellow)}
-.promo-band h2{margin:12px 0 14px;font-size:clamp(30px,3.6vw,46px)}
-.promo-band p{color:#FBE3E3;max-width:460px;margin-bottom:24px}
-.promo-band .valid{font-size:13px;color:#FBD0D0;margin-top:18px;display:flex;gap:8px;align-items:center}
-.promo-items{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:30px 34px 30px 0;position:relative;z-index:1;align-content:center}
-.pi{background:#fff;color:var(--ink);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;box-shadow:0 14px 30px -18px rgba(0,0,0,.6)}
-.pi img{width:100%;aspect-ratio:4/3;object-fit:contain}
-.pi b{font-family:var(--display);text-transform:uppercase;font-size:17px;line-height:1.1}
-.pi a{font-size:12px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.06em;display:inline-flex;gap:6px;align-items:center}
-.pi a svg{width:14px;height:14px}
-
-/* why */
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.why{border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.25s;background:#fff}
-.why:hover{border-color:var(--red);transform:translateY(-3px);box-shadow:0 16px 32px -24px rgba(200,22,29,.6)}
-.why .ic{width:50px;height:50px;border-radius:12px;background:#FDECEC;color:var(--red);display:grid;place-items:center;margin-bottom:16px}
-.why .ic svg{width:26px;height:26px}
-.why h3{font-size:20px;margin-bottom:6px}
-.why p{font-size:14px;color:var(--gray)}
-.brands{margin-top:46px;border-top:1px solid var(--line);padding-top:34px}
-.brands h3{font-size:18px;color:var(--gray);letter-spacing:.08em;margin-bottom:16px;text-align:center}
-.brand-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.brand-row a{font-family:var(--display);font-weight:600;font-size:18px;letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--line);border-radius:10px;padding:10px 18px;color:#3A3F4A;transition:.2s}
-.brand-row a:hover{border-color:var(--red);color:var(--red)}
-
-/* about */
-.about{background:var(--char);color:#fff;position:relative;overflow:hidden}
-.about::before{content:"";position:absolute;right:-120px;top:0;bottom:0;width:520px;background:var(--red);transform:skewX(-16deg);opacity:.9}
-.about .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.about .kicker{color:#FF6B70}
-.about h2{margin:12px 0 18px}
-.about .lead{color:#C9CCD3}
-.about ul{list-style:none;margin-top:24px;display:grid;gap:12px}
-.about li{display:flex;gap:12px;align-items:flex-start}
-.about li svg{width:22px;height:22px;flex:none;color:var(--red2);margin-top:1px}
-.about .photo{position:relative}
-.about .photo img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
-.about .slogan{position:absolute;left:-26px;bottom:-26px;background:#fff;color:var(--ink);border-radius:14px;padding:18px 22px;max-width:300px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
-.about .slogan b{font-family:var(--display);text-transform:uppercase;font-size:22px;line-height:1.05;display:block;color:var(--red)}
-.about .slogan span{font-size:13px;color:var(--gray)}
-
-/* contact */
-.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.br{border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px;background:#fff}
-.br h3{font-size:20px;display:flex;gap:10px;align-items:center}
-.br h3 svg{width:22px;height:22px;color:var(--red);flex:none}
-.br p{font-size:14px;color:var(--gray)}
-.br .row{display:flex;gap:16px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
-.br .row a{font-size:13px;font-weight:700;display:inline-flex;gap:6px;align-items:center;color:var(--red)}
-.br .row a svg{width:15px;height:15px}
-.contact-strip{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.cs{background:var(--bg);border-radius:var(--r);padding:20px 22px;display:flex;gap:14px;align-items:center}
-.cs svg{width:28px;height:28px;color:var(--red);flex:none}
-.cs b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray)}
-.cs span{font-weight:600}
-
-footer{background:var(--ink);color:#AEB3BD;font-size:14px;padding:54px 0 28px}
-.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
-footer img{height:54px;width:auto;margin-bottom:14px}
-footer h4{font-family:var(--display);text-transform:uppercase;color:#fff;font-size:16px;letter-spacing:.08em;margin-bottom:12px}
-footer nav{display:grid;gap:8px}
-footer nav a:hover{color:#fff}
-.social{display:flex;gap:10px;margin-top:16px}
-.social a{width:40px;height:40px;border-radius:50%;background:#22262E;display:grid;place-items:center;transition:.2s}
-.social a:hover{background:var(--red);color:#fff}
-.social svg{width:18px;height:18px}
-.f-bottom{margin-top:38px;padding-top:18px;border-top:1px solid #262A33;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px}
-
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;opacity:0;pointer-events:none;transform:translateY(16px);display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;border-radius:999px;padding:14px 20px 14px 16px;font-weight:700;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);transition:.2s}
-.wa-float.show{opacity:1;pointer-events:auto;transform:none}
-.wa-float.show:hover{transform:translateY(-2px)}
-.wa-float svg{width:26px;height:26px}
-
-.drawer{position:fixed;inset:0;z-index:80;background:var(--ink);color:#fff;padding:22px;display:flex;flex-direction:column;transform:translateX(100%);transition:.3s}
-.drawer.open{transform:none}
-.drawer .top{display:flex;justify-content:space-between;align-items:center}
-.drawer .top img{height:40px}
-.drawer nav{display:grid;gap:4px;margin-top:36px}
-.drawer nav a{font-family:var(--display);text-transform:uppercase;font-size:28px;padding:8px 0;border-bottom:1px solid #262A33}
-.drawer .btn{margin-top:auto}
-
-.reveal{opacity:0;transform:translateY(18px);transition:.7s}
-.reveal.in{opacity:1;transform:none}
-
-@media (max-width:1060px){
-  nav.main,header .btn-light{display:none}
-  .menu-btn{display:grid;place-items:center}
-  .qform{grid-template-columns:1fr 1fr}
-  .qform .extra{grid-template-columns:1fr 1fr}
-  .qform .extra .field:last-child{grid-column:1/-1}
-  .qform .btn{grid-column:1/-1}
-  .cats{grid-template-columns:repeat(2,1fr)}
-  .why-grid{grid-template-columns:repeat(2,1fr)}
-  .promo-band{grid-template-columns:1fr}
-  .promo-items{padding:0 30px 30px}
-  .about .wrap{grid-template-columns:1fr;gap:56px}
-  .about::before{opacity:.25}
-  .branches{grid-template-columns:1fr 1fr}
-  .promo-products{display:none}
-}
-@media (max-width:640px){
-  section{padding:64px 0}
-  .topbar .items{display:none}
-  .topbar .wrap{justify-content:center}
-  header .wrap{height:66px}
-  .brand img{height:36px}
-  .slide{height:540px;align-items:flex-end;padding-bottom:70px}
-  .slide .shade{background:linear-gradient(180deg,rgba(14,15,18,.15) 0%,rgba(14,15,18,.75) 45%,rgba(14,15,18,.96) 100%)}
-  .slide .stripe,.slide .stripe2{display:none}
-  .slide p{font-size:15px;margin-bottom:20px}
-  .slide .ctas .btn{flex:1;padding:13px 16px}
-  .arrow{display:none}
-  .qform,.qform .extra{grid-template-columns:1fr}
-  .cats{grid-template-columns:1fr 1fr;gap:10px}
-  .cat{padding:14px;aspect-ratio:3/4}
-  .cat h3{font-size:19px}
-  .cat p{display:none}
-  .why-grid,.branches,.contact-strip,.f-grid{grid-template-columns:1fr}
-  .promo-band .txt{padding:32px 24px}
-  .promo-items{padding:0 18px 24px;gap:10px}
-  .about .slogan{left:12px;bottom:-30px}
-  .wa-float span{display:none}
-  .wa-float{padding:15px}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-</style>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.32l-.35-.2-3.57.93.96-3.48-.23-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.44-9.44 9.44Zm8.04-17.48A11.3 11.3 0 0 0 12.04.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.95 1.52 5.67L.58 23.62l6.03-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.26 0 11.36-5.1 11.36-11.36 0-3.03-1.18-5.89-3.33-8.03Z"/></symbol>
   <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
   <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
   <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
   <symbol id="check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
   <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 16v-4l2-5h14l2 5v4"/><path d="M3 16h18v2H3z"/><circle cx="7" cy="18.5" r="1.5"/><circle cx="17" cy="18.5" r="1.5"/><path d="M5 12h14"/></g></symbol>
+  <symbol id="gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></g></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></g></symbol>
 </svg>
-
 <div class="topbar">
   <div class="wrap">
     <div class="items">
@@ -279,65 +36,71 @@ footer nav a:hover{color:#fff}
       <span><svg><use href="#check"/></svg> Asesoría para encontrar la pieza correcta</span>
       <span><svg><use href="#pin"/></svg> 6 sucursales en Guatemala</span>
     </div>
-    <span><svg><use href="#clock"/></svg> Lun – Vie 8:00 a 18:00 · Sáb 8:00 a 13:00</span>
+    <span><svg><use href="#clock"/></svg> Lun – Vie 8:00 a 17:00 · Sáb 8:00 a 13:00</span>
   </div>
 </div>
-
 <header>
   <div class="wrap">
-    <a href="#inicio" class="brand" aria-label="Servi-Repuestos, S.A. — inicio"><img src="img/logo-white.png" alt="Servi-Repuestos, S.A. — Nuestro servicio hace la diferencia"></a>
+    <a href="./" class="brand" aria-label="Servi-Repuestos, S.A. — inicio"><img src="img/logo-white.png" alt="Servi-Repuestos, S.A. — Nuestro servicio hace la diferencia"></a>
     <nav class="main">
-      <a href="#cotizar">Cotizar</a>
-      <a href="#repuestos">Repuestos</a>
-      <a href="#promociones" data-promo>Promociones</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#sucursales">Sucursales</a>
+      <a href="./" class="on">Inicio</a>
+      <a href="repuestos/">Repuestos</a>
+      <a href="promociones/">Promociones</a>
+      <a href="nosotros/">Nosotros</a>
+      <a href="./#sucursales">Sucursales</a>
     </nav>
-    <a class="btn btn-light" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> WhatsApp</a>
+    <a class="btn btn-red head-cta" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar</a>
     <button class="menu-btn" aria-label="Abrir menú" onclick="drawer(true)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
   </div>
+  <div class="stripes" aria-hidden="true"><i></i><i></i></div>
 </header>
-
 <div class="drawer" id="drawer">
   <div class="top"><img src="img/logo-white.png" alt="Servi-Repuestos"><button class="menu-btn" style="display:grid;margin:0" aria-label="Cerrar menú" onclick="drawer(false)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
   <nav onclick="drawer(false)">
-    <a href="#cotizar">Cotizar repuesto</a>
-    <a href="#repuestos">Repuestos</a>
-    <a href="#promociones" data-promo>Promociones</a>
-    <a href="#nosotros">Nosotros</a>
-    <a href="#sucursales">Sucursales</a>
+      <a href="./" class="on">Inicio</a>
+      <a href="repuestos/">Repuestos</a>
+      <a href="promociones/">Promociones</a>
+      <a href="nosotros/">Nosotros</a>
+      <a href="./#sucursales">Sucursales</a>
   </nav>
-  <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Escribir por WhatsApp</a>
+  <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar por WhatsApp</a>
 </div>
-
-<!-- 1. BANNER -->
-<section class="slider" id="inicio" style="padding:0" aria-roledescription="carrusel" aria-label="Destacados">
+<main>
+<section class="slider" id="inicio" aria-roledescription="carrusel" aria-label="Destacados">
   <div class="track" id="track">
-
-    <div class="slide" aria-roledescription="diapositiva" aria-label="1 de 5">
+    <div class="slide">
       <img class="bg" src="img/hero.webp" alt="Repuestos automotrices: frenos, filtros, amortiguadores y bujías" style="object-position:right center">
       <div class="shade"></div><div class="stripe"></div><div class="stripe2"></div>
       <div class="wrap" style="width:100%"><div class="content">
         <div class="tag"><span>SERVI-REPUESTOS, S.A.</span></div>
         <h1>El repuesto <em>correcto</em> para tu vehículo</h1>
         <p>Dinos marca, modelo y año, y un asesor te confirma la pieza exacta, disponibilidad y precio por WhatsApp.</p>
-        <div class="ctas"><a href="#cotizar" class="btn btn-red">Cotizar mi repuesto</a><a class="btn btn-outline" data-wa="Hola Servi-Repuestos, necesito ayuda para encontrar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Hablar con un asesor</a></div>
+        <div class="ctas"><a class="btn btn-red" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar mi repuesto</a><a href="#sucursales" class="btn btn-outline">Ver sucursales</a></div>
       </div></div>
     </div>
-
-    <div class="slide promo" data-promo aria-roledescription="diapositiva" aria-label="2 de 5">
+    <div class="slide feature" data-promo>
+      <div class="shade"></div>
+      <img class="feat-img" src="img/promo-bujes-rogue.jpg" alt="Bujes de puente para Nissan Rogue 2008 a 2018">
+      <div class="wrap" style="width:100%"><div class="content">
+        <div class="tag red"><span>PRODUCTO DESTACADO</span></div>
+        <h2>Bujes de puente <em>Nissan Rogue</em></h2>
+        <p class="years">2008 – 2018</p>
+        <p>Pregunta por existencias y precio en tu sucursal más cercana.</p>
+        <div class="ctas"><a class="btn btn-red" data-wa="Hola Servi-Repuestos, quisiera cotizar los bujes de puente para Nissan Rogue." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar bujes</a><a href="promociones/" class="btn btn-outline">Ver promociones</a></div>
+      </div></div>
+    </div>
+    <div class="slide promo" data-promo>
       <div class="shade"></div>
       <div class="promo-products"><div><img src="img/p-pastillas.webp" alt="Pastillas de freno"></div><div><img src="img/p-filtro.webp" alt="Filtro de aceite"></div><div><img src="img/p-bujias.webp" alt="Bujías"></div><div><img src="img/p-bateria.webp" alt="Batería"></div></div>
       <div class="wrap" style="width:100%"><div class="content">
-        <div class="tag" style="background:#121418"><span>OFERTAS DE TEMPORADA</span></div>
-        <h2>Precios especiales en <em style="color:var(--yellow)">mantenimiento</em></h2>
+        <div class="tag red"><span>OFERTAS DE TEMPORADA</span></div>
+        <h2>Precios especiales en <em>mantenimiento</em></h2>
         <div class="big-off">20%<small>HASTA<br>DE DESCUENTO</small></div>
-        <p style="color:#FDE2E2">Pastillas de freno, filtros, bujías y baterías en productos seleccionados.</p>
-        <div class="ctas"><a href="#promociones" class="btn btn-light">Ver ofertas</a><a class="btn btn-outline" data-wa="Hola Servi-Repuestos, quisiera información de las ofertas de mantenimiento." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar</a></div>
+        <p>Pastillas de freno, filtros, bujías y baterías en productos seleccionados.</p>
+        <div class="ctas"><a href="promociones/" class="btn btn-light">Ver ofertas</a><a class="btn btn-outline" data-wa="Hola Servi-Repuestos, quisiera información de las ofertas de mantenimiento." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar</a></div>
       </div></div>
     </div>
-
-    <div class="slide" aria-roledescription="diapositiva" aria-label="3 de 5">
+    <div class="slide">
       <img class="bg" src="img/frenos.webp" alt="Sistema de frenos: disco y caliper" style="object-position:70% center">
       <div class="shade"></div><div class="stripe"></div><div class="stripe2"></div>
       <div class="wrap" style="width:100%"><div class="content">
@@ -347,8 +110,7 @@ footer nav a:hover{color:#fff}
         <div class="ctas"><a class="btn btn-red" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de frenos para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar frenos</a></div>
       </div></div>
     </div>
-
-    <div class="slide" aria-roledescription="diapositiva" aria-label="4 de 5">
+    <div class="slide">
       <img class="bg" src="img/suspension.webp" alt="Suspensión: amortiguador y resorte" style="object-position:70% center">
       <div class="shade"></div><div class="stripe"></div><div class="stripe2"></div>
       <div class="wrap" style="width:100%"><div class="content">
@@ -358,126 +120,110 @@ footer nav a:hover{color:#fff}
         <div class="ctas"><a class="btn btn-red" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de suspensión o dirección." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar suspensión</a></div>
       </div></div>
     </div>
-
-    <div class="slide" aria-roledescription="diapositiva" aria-label="5 de 5">
-      <img class="bg" src="img/motor.webp" alt="Repuestos de motor" style="object-position:70% center">
-      <div class="shade"></div><div class="stripe"></div><div class="stripe2"></div>
-      <div class="wrap" style="width:100%"><div class="content">
-        <div class="tag"><span>TALLERES Y FLOTILLAS</span></div>
-        <h2>¿Compras para tu <em>negocio</em>?</h2>
-        <p>Atención preferencial para talleres, flotillas y empresas: cotizaciones por lista y un asesor para tus compras recurrentes.</p>
-        <div class="ctas"><a class="btn btn-red" data-wa="Hola Servi-Repuestos, tengo un taller / flotilla y quisiera información para compras recurrentes." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Atención empresarial</a></div>
-      </div></div>
-    </div>
-
   </div>
-  <button class="arrow prev" aria-label="Anterior" onclick="go(cur-1,true)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button>
-  <button class="arrow next" aria-label="Siguiente" onclick="go(cur+1,true)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button>
+  <button class="arrow prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="arrow next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button>
   <div class="dots" id="dots"></div>
 </section>
-
-<!-- 2. COTIZADOR -->
-<section class="quote" id="cotizar">
+<section id="sucursales" class="sucursales">
   <div class="wrap">
-    <h2>¿Para qué vehículo buscas repuestos?</h2>
-    <p class="sub">Llena los datos y te enviamos a WhatsApp con tu solicitud lista. Un asesor te confirma compatibilidad, existencia y precio.</p>
-    <form class="qform" id="qform" novalidate>
-      <div class="field"><label for="qMarca">Marca</label><select id="qMarca"></select></div>
-      <div class="field"><label for="qModelo">Modelo</label><input id="qModelo" placeholder="Ej. Corolla"></div>
-      <div class="field"><label for="qAnio">Año</label><select id="qAnio"></select></div>
-      <div class="field"><label for="qMotor">Motor (opcional)</label><input id="qMotor" placeholder="Ej. 1.8L"></div>
-      <div class="field"><label for="qRep">Repuesto que necesitas</label><input id="qRep" placeholder="Ej. Pastillas de freno delanteras"></div>
-      <button class="btn btn-wa" type="submit"><svg><use href="#wa"/></svg> Cotizar</button>
-      <div class="extra">
-        <div class="field"><label for="qNombre">Tu nombre (opcional)</label><input id="qNombre" autocomplete="name" placeholder="Nombre"></div>
-        <div class="field"><label for="qSuc">Sucursal preferida</label><select id="qSuc"></select></div>
-        <div class="field"><label for="qParte">No. de parte o detalle (opcional)</label><input id="qParte" placeholder="Si lo tienes, nos ayuda a encontrarlo más rápido"></div>
+    <div class="head reveal"><div><span class="kicker">Nuestras sucursales</span><h2>Visítanos en la sucursal <span class="hl">más cercana</span></h2></div>
+    <p class="lead">Seis sucursales en la Ciudad de Guatemala y Mixco. Recoge tu repuesto en tienda o escríbenos antes para confirmar existencias.</p></div>
+    <div class="branches">
+      <div class="br reveal">
+        <h3><svg><use href="#pin"/></svg> Petapa Central</h3>
+        <p>Avenida Petapa 4-29 Zona 12, Guatemala</p>
+        <p class="tels"><svg><use href="#phone"/></svg> <a href="tel:+50223070107">2307-0107</a><a href="tel:+50241583903">4158-3903</a><a href="tel:+50231804485">3180-4485</a><a href="tel:+50255536690">5553-6690</a></p>
+        <div class="row">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Servirepuestos+Avenida+Petapa+4-29+Zona+12%2C+Guatemala" target="_blank" rel="noopener"><svg><use href="#pin"/></svg> Cómo llegar</a>
+          <a href="tel:+50223070107"><svg><use href="#phone"/></svg> Llamar</a>
+        </div>
       </div>
-    </form>
-    <p class="note"><svg><use href="#wa"/></svg> ¿Tienes foto del repuesto o de la tarjeta de circulación? Envíala en el chat y lo encontramos más rápido.</p>
-  </div>
-</section>
-
-<!-- 3. CATÁLOGO -->
-<section id="repuestos">
-  <div class="wrap">
-    <div class="head reveal">
-      <div><span class="kicker">Catálogo</span><h2>Encuentra el repuesto <span class="hl">que necesitas</span></h2></div>
-      <p class="lead">Elige una categoría y cotiza directo con un asesor. Si no la ves aquí, pregúntanos: la conseguimos.</p>
-    </div>
-    <div class="cats" id="cats"></div>
-    <div class="chips reveal" id="chips"></div>
-  </div>
-</section>
-
-<!-- 4. PROMOCIONES -->
-<section class="promos" id="promociones" data-promo>
-  <div class="wrap">
-    <div class="promo-band reveal">
-      <div class="txt">
-        <span class="kicker">Ofertas de temporada</span>
-        <h2>Precios especiales en mantenimiento</h2>
-        <p>Descuentos de hasta 20% en pastillas de freno, filtros, bujías y baterías seleccionadas. Existencias limitadas por sucursal.</p>
-        <a class="btn btn-light" data-wa="Hola Servi-Repuestos, quisiera cotizar las ofertas de mantenimiento de temporada." target="_blank" rel="noopener"><svg style="color:#25D366"><use href="#wa"/></svg> Cotizar ofertas</a>
-        <p class="valid"><svg width="16" height="16"><use href="#clock"/></svg> Válido hasta el 31 de diciembre de 2026 o hasta agotar existencias.</p>
+      <div class="br reveal">
+        <h3><svg><use href="#pin"/></svg> El Castaño</h3>
+        <p>Calzada San Juan, Centro Comercial El Castaño, Local 35, Zona 3 de Mixco</p>
+        <p class="tels"><svg><use href="#phone"/></svg> <a href="tel:+50254913916">5491-3916</a><a href="tel:+50258625915">5862-5915</a><a href="tel:+50255535530">5553-5530</a></p>
+        <div class="row">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Servirepuestos+Calzada+San+Juan%2C+Centro+Comercial+El+Casta%C3%B1o%2C+Local+35%2C+Zona+3+de+Mixco" target="_blank" rel="noopener"><svg><use href="#pin"/></svg> Cómo llegar</a>
+          <a href="tel:+50254913916"><svg><use href="#phone"/></svg> Llamar</a>
+        </div>
       </div>
-      <div class="promo-items" id="promoItems"></div>
+      <div class="br reveal">
+        <h3><svg><use href="#pin"/></svg> Aguilar Batres</h3>
+        <p>Calzada Aguilar Batres 26-39 Zona 12, Guatemala</p>
+        <p class="tels"><svg><use href="#phone"/></svg> <a href="tel:+50242900927">4290-0927</a><a href="tel:+50230038887">3003-8887</a><a href="tel:+50230038188">3003-8188</a></p>
+        <div class="row">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Servirepuestos+Calzada+Aguilar+Batres+26-39+Zona+12%2C+Guatemala" target="_blank" rel="noopener"><svg><use href="#pin"/></svg> Cómo llegar</a>
+          <a href="tel:+50242900927"><svg><use href="#phone"/></svg> Llamar</a>
+        </div>
+      </div>
+      <div class="br reveal">
+        <h3><svg><use href="#pin"/></svg> Calle Martí</h3>
+        <p>Calle Martí 12-58 Zona 2, Guatemala</p>
+        <p class="tels"><svg><use href="#phone"/></svg> <a href="tel:+50253740817">5374-0817</a><a href="tel:+50230032322">3003-2322</a><a href="tel:+50230035434">3003-5434</a></p>
+        <div class="row">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Servirepuestos+Calle+Mart%C3%AD+12-58+Zona+2%2C+Guatemala" target="_blank" rel="noopener"><svg><use href="#pin"/></svg> Cómo llegar</a>
+          <a href="tel:+50253740817"><svg><use href="#phone"/></svg> Llamar</a>
+        </div>
+      </div>
+      <div class="br reveal">
+        <h3><svg><use href="#pin"/></svg> Metaterminal</h3>
+        <p>Centro Comercial Metaterminal, Local 9, Zona 18, Guatemala</p>
+        <p class="tels"><svg><use href="#phone"/></svg> <a href="tel:+50248788092">4878-8092</a><a href="tel:+50255536670">5553-6670</a><a href="tel:+50230040825">3004-0825</a></p>
+        <div class="row">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Servirepuestos+Centro+Comercial+Metaterminal%2C+Local+9%2C+Zona+18%2C+Guatemala" target="_blank" rel="noopener"><svg><use href="#pin"/></svg> Cómo llegar</a>
+          <a href="tel:+50248788092"><svg><use href="#phone"/></svg> Llamar</a>
+        </div>
+      </div>
+      <div class="br reveal">
+        <h3><svg><use href="#pin"/></svg> Atanasio</h3>
+        <p>Centro Comercial Plaza Atanasio, Local 149, Zona 12, Guatemala</p>
+        <p class="tels"><svg><use href="#phone"/></svg> <a href="tel:+50256269076">5626-9076</a><a href="tel:+50235994745">3599-4745</a><a href="tel:+50230042597">3004-2597</a></p>
+        <div class="row">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Servirepuestos+Centro+Comercial+Plaza+Atanasio%2C+Local+149%2C+Zona+12%2C+Guatemala" target="_blank" rel="noopener"><svg><use href="#pin"/></svg> Cómo llegar</a>
+          <a href="tel:+50256269076"><svg><use href="#phone"/></svg> Llamar</a>
+        </div>
+      </div>
+    </div>
+    <p class="hours reveal"><svg><use href="#clock"/></svg> Horario de todas las sucursales: <b>Lun – Vie 8:00 a 17:00 · Sáb 8:00 a 13:00</b></p>
+  </div>
+</section>
+<section class="cotizar" id="cotizar">
+  <div class="wrap">
+    <div class="cot-head reveal">
+      <div>
+        <span class="kicker light">Cotiza por WhatsApp</span>
+        <h2>Cotizar tu repuesto es <span class="hl2">así de fácil</span></h2>
+        <p>Te atendemos directo por WhatsApp, sin formularios. Mientras más datos nos des, más rápido te confirmamos la pieza correcta.</p>
+      </div>
+      <a class="btn btn-wa big" data-wa="Hola Servi-Repuestos 👋 Quisiera cotizar un repuesto.
+
+Vehículo (marca, modelo, año):
+Motor:
+Repuesto que necesito:" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar por WhatsApp</a>
+    </div>
+    <div class="steps"><div class="step reveal"><span class="n">1</span><div class="ic"><svg><use href="#chat"/></svg></div><h3>Escríbenos por WhatsApp</h3><p>Toca el botón y se abre el chat con un asesor de Servi-Repuestos.</p></div><div class="step reveal"><span class="n">2</span><div class="ic"><svg><use href="#car"/></svg></div><h3>Cuéntanos de tu vehículo</h3><p>Marca, modelo, año y motor. Si puedes, envía foto de la tarjeta de circulación.</p></div><div class="step reveal"><span class="n">3</span><div class="ic"><svg><use href="#camera"/></svg></div><h3>Dinos qué repuesto necesitas</h3><p>El nombre de la pieza, el número de parte o una foto de la pieza usada.</p></div><div class="step reveal"><span class="n">4</span><div class="ic"><svg><use href="#check"/></svg></div><h3>Recibe tu cotización</h3><p>Te confirmamos compatibilidad, precio, existencia y la sucursal donde recogerlo.</p></div></div>
+    <div class="example reveal">
+      <b>Ejemplo de mensaje:</b>
+      <span>“Hola, necesito <u>pastillas de freno delanteras</u> para un <u>Toyota Corolla 2018, motor 1.8</u>.”</span>
     </div>
   </div>
 </section>
-
-<!-- 5. POR QUÉ ELEGIRNOS -->
+<section class="explore">
+  <div class="wrap">
+    <div class="ex-grid"><a class="ex reveal" href="repuestos/"><img src="img/suspension.webp" alt="" loading="lazy"><span><b>Repuestos</b><small>Frenos, suspensión, motor, clutch, eléctrico y más.</small><i>Ver más <svg><use href="#arrow"/></svg></i></span></a><a class="ex reveal" href="promociones/"><img src="img/frenos.webp" alt="" loading="lazy"><span><b>Promociones</b><small>Ofertas de temporada y productos destacados.</small><i>Ver más <svg><use href="#arrow"/></svg></i></span></a><a class="ex reveal" href="nosotros/"><img src="img/transmision.webp" alt="" loading="lazy"><span><b>Nosotros</b><small>Conoce a Servi-Repuestos y la atención para talleres.</small><i>Ver más <svg><use href="#arrow"/></svg></i></span></a></div>
+  </div>
+</section>
 <section id="porque">
   <div class="wrap">
     <div class="head reveal"><div><span class="kicker">Por qué elegirnos</span><h2>Nuestro servicio <span class="hl">hace la diferencia</span></h2></div></div>
-    <div class="why-grid">
-      <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2"/><circle cx="12" cy="6" r="3"/><path d="M8 21h8"/></svg></div><h3>Asesoría experta</h3><p>Te ayudamos a confirmar la pieza exacta para tu vehículo antes de comprar.</p></div>
-      <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><h3>Compra segura</h3><p>Repuestos de marcas reconocidas y compatibilidad verificada.</p></div>
-      <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div><h3>Amplia variedad</h3><p>Frenos, suspensión, motor, clutch, eléctrico y más para las marcas más comunes del país.</p></div>
-      <div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>6 sucursales</h3><p>En la capital, Mixco y Chimaltenango. Recoge en la más cercana.</p></div>
-    </div>
-    <div class="brands reveal">
-      <h3>Repuestos para las marcas que más circulan en Guatemala</h3>
-      <div class="brand-row" id="brandRow"></div>
-    </div>
+    <div class="why-grid"><div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2"/><circle cx="12" cy="6" r="3"/><path d="M8 21h8"/></svg></div><h3>Asesoría experta</h3><p>Te ayudamos a confirmar la pieza exacta para tu vehículo antes de comprar.</p></div><div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><h3>Compra segura</h3><p>Repuestos de marcas reconocidas y compatibilidad verificada.</p></div><div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div><h3>Amplia variedad</h3><p>Frenos, suspensión, motor, clutch, eléctrico y más para las marcas más comunes del país.</p></div><div class="why reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>6 sucursales</h3><p>En la Ciudad de Guatemala y Mixco. Recoge en la más cercana.</p></div></div>
+    <div class="brands reveal"><h3>Repuestos para las marcas que más circulan en Guatemala</h3><div class="brand-row"><span>Toyota</span><span>Honda</span><span>Nissan</span><span>Mazda</span><span>Hyundai</span><span>Kia</span><span>Mitsubishi</span><span>Ford</span><span>Chevrolet</span><span>Volkswagen</span><span>Suzuki</span><span>Isuzu</span></div></div>
   </div>
 </section>
-
-<!-- 6. NOSOTROS -->
-<section class="about" id="nosotros">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="kicker">Nosotros</span>
-      <h2>Repuestos con el respaldo de un equipo que conoce tu carro</h2>
-      <p class="lead">En Servi-Repuestos, S.A. no solo vendemos piezas: te ayudamos a encontrar la correcta para que tu vehículo vuelva a la calle rápido y seguro. Atendemos a conductores particulares, talleres mecánicos y flotillas en toda Guatemala.</p>
-      <ul>
-        <li><svg><use href="#check"/></svg><span>Atención preferencial para talleres y flotillas, con cotización por lista de repuestos.</span></li>
-        <li><svg><use href="#check"/></svg><span>Asesores que verifican la compatibilidad antes de vender.</span></li>
-        <li><svg><use href="#check"/></svg><span>Seis sucursales para que tengas tu repuesto cerca.</span></li>
-      </ul>
-      <a class="btn btn-red" style="margin-top:28px" data-wa="Hola Servi-Repuestos, tengo un taller / flotilla y quisiera información para compras recurrentes." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Atención para talleres</a>
-    </div>
-    <div class="photo reveal">
-      <img src="img/transmision.webp" alt="Repuestos de transmisión y engranajes" loading="lazy">
-      <div class="slogan"><b>Nuestro servicio hace la diferencia</b><span>Servi-Repuestos, S.A.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- 7. SUCURSALES / CONTACTO -->
-<section id="sucursales">
-  <div class="wrap">
-    <div class="head reveal"><div><span class="kicker">Sucursales</span><h2>Visítanos en la sucursal <span class="hl">más cercana</span></h2></div><p class="lead">Recoge tu repuesto en tienda o escríbenos para confirmar existencias antes de llegar.</p></div>
-    <div class="branches" id="branches"></div>
-    <div class="contact-strip reveal">
-      <div class="cs"><svg><use href="#clock"/></svg><div><b>Horario</b><span>Lun – Vie 8:00 a 18:00 · Sáb 8:00 a 13:00</span></div></div>
-      <a class="cs" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg style="color:#25D366"><use href="#wa"/></svg><div><b>WhatsApp</b><span id="waText">Escríbenos</span></div></a>
-      <a class="cs" id="telLink"><svg><use href="#phone"/></svg><div><b>Teléfono</b><span id="telText">Llámanos</span></div></a>
-    </div>
-  </div>
-</section>
-
+</main>
 <footer>
+  <div class="stripes" aria-hidden="true"><i></i><i></i></div>
   <div class="wrap">
     <div class="f-grid">
       <div>
@@ -485,139 +231,21 @@ footer nav a:hover{color:#fff}
         <p>Repuestos automotrices para las principales marcas de vehículos en Guatemala. Nuestro servicio hace la diferencia.</p>
         <div class="social" id="social"></div>
       </div>
-      <div><h4>Navegación</h4><nav><a href="#cotizar">Cotizar repuesto</a><a href="#repuestos">Repuestos</a><a href="#promociones" data-promo>Promociones</a><a href="#nosotros">Nosotros</a><a href="#sucursales">Sucursales</a></nav></div>
-      <div><h4>Horario</h4><p>Lunes a viernes<br>8:00 a 18:00</p><p style="margin-top:8px">Sábado<br>8:00 a 13:00</p></div>
+      <div><h4>Navegación</h4><nav>
+      <a href="./">Inicio</a>
+      <a href="repuestos/">Repuestos</a>
+      <a href="promociones/">Promociones</a>
+      <a href="nosotros/">Nosotros</a>
+      <a href="./#sucursales">Sucursales</a>
+      </nav></div>
+      <div><h4>Horario</h4><p>Lunes a viernes<br>8:00 a 17:00</p><p style="margin-top:8px">Sábado<br>8:00 a 13:00</p>
+        <a class="btn btn-wa" style="margin-top:18px" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> WhatsApp</a></div>
     </div>
     <div class="f-bottom"><span>© <span id="yr"></span> Servi-Repuestos, S.A. Todos los derechos reservados.</span><span>Guatemala</span></div>
   </div>
 </footer>
+<a class="wa-float" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg><use href="#wa"/></svg><span>Cotizar</span></a>
+<script src="js/site.js"></script>
 
-<a class="wa-float" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg><use href="#wa"/></svg><span>¿Te ayudamos?</span></a>
-
-<script>
-/* ============ DATOS DEL NEGOCIO (confirmar con el cliente) ============ */
-const CONFIG = {
-  whatsapp: "50200000000",          // ← número de WhatsApp principal (con 502)
-  telefono: "",                     // ← teléfono fijo, ej. "+502 2222-2222"
-  promoHasta: "2027-01-01T00:00:00-06:00", // la sección de promociones se oculta sola en esta fecha
-  redes: { facebook: "", instagram: "", tiktok: "" }
-};
-const SUCURSALES = [
-  {n:"Petapa", d:"27 Avenida 2-00 Zona 12, Colonia Petapa, Guatemala", q:"14.6037,-90.5549"},
-  {n:"Aguilar Batres", d:"Boulevard Aguilar Batres Km. 5.5 Zona 11, Guatemala", q:"14.6154,-90.5387"},
-  {n:"Atanasio", d:"Calzada Atanasio Tzul 22-05 Zona 12, Guatemala", q:"14.6012,-90.5456"},
-  {n:"El Castaño", d:"Carretera al Salvador Km. 12.5, Zona 2 de Mixco, El Castaño", q:"14.6378,-90.5698"},
-  {n:"Meta Terminal", d:"Terminal de Transportes Metropolitana, Zona 12, Guatemala", q:"14.6098,-90.5587"},
-  {n:"Chimaltenango", d:"4a Calle 2-45 Zona 1, Chimaltenango", q:"14.6624,-90.8201"}
-];
-const CATEGORIAS = [
-  {n:"Frenos", d:"Pastillas, discos, calipers, líquido de frenos", img:"frenos"},
-  {n:"Suspensión", d:"Amortiguadores, resortes, bujes, rótulas", img:"suspension"},
-  {n:"Dirección", d:"Cremalleras, terminales, bombas, rótulas", img:"direccion"},
-  {n:"Motor", d:"Pistones, anillos, válvulas, sellos, bomba de aceite", img:"motor"},
-  {n:"Transmisión", d:"Sincronizadores, engranajes, retenes, sellos", img:"transmision"},
-  {n:"Clutch", d:"Discos, platos, collarines, cables", img:"clutch"},
-  {n:"Sistema eléctrico", d:"Baterías, alternadores, starters, sensores", img:"electrico"},
-  {n:"Encendido", d:"Bujías, cables, bobinas, distribuidores", img:"encendido"}
-];
-const OTRAS = ["Enfriamiento","Filtros","Rodamientos","Retenedores","Lubricantes","Accesorios"];
-const MARCAS = ["Toyota","Honda","Nissan","Mazda","Hyundai","Kia","Mitsubishi","Ford","Chevrolet","Volkswagen","Suzuki","Isuzu"];
-const PROMOS = [
-  {n:"Pastillas de freno", img:"p-pastillas"},
-  {n:"Filtros de aceite", img:"p-filtro"},
-  {n:"Bujías", img:"p-bujias"},
-  {n:"Baterías", img:"p-bateria"}
-];
-/* ===================================================================== */
-
-const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const wa = t => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
-const promoOn = Date.now() < new Date(CONFIG.promoHasta).getTime();
-if(!promoOn) document.querySelectorAll("[data-promo]").forEach(e=>e.remove());
-
-$("#cats").innerHTML = CATEGORIAS.map(c=>`
-  <a class="cat reveal" href="${wa(`Hola Servi-Repuestos, quisiera cotizar repuestos de ${c.n.toLowerCase()} para mi vehículo.`)}" target="_blank" rel="noopener">
-    <img src="img/${c.img}.webp" alt="Repuestos de ${esc(c.n.toLowerCase())} en Guatemala" loading="lazy">
-    <h3>${esc(c.n)}</h3><p>${esc(c.d)}</p>
-    <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-  </a>`).join("");
-$("#chips").innerHTML = OTRAS.map(o=>`<a href="${wa(`Hola Servi-Repuestos, quisiera cotizar repuestos de ${o.toLowerCase()}.`)}" target="_blank" rel="noopener">${o}</a>`).join("");
-$("#brandRow").innerHTML = MARCAS.map(m=>`<a href="#cotizar" onclick="pickBrand('${m}')">${m}</a>`).join("");
-if($("#promoItems")) $("#promoItems").innerHTML = PROMOS.map(p=>`
-  <div class="pi"><img src="img/${p.img}.webp" alt="${esc(p.n)} en oferta" loading="lazy"><b>${esc(p.n)}</b>
-  <a href="${wa(`Hola Servi-Repuestos, quisiera cotizar la oferta de ${p.n.toLowerCase()}.`)}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar</a></div>`).join("");
-$("#branches").innerHTML = SUCURSALES.map(s=>`
-  <div class="br reveal">
-    <h3><svg><use href="#pin"/></svg> Sucursal ${esc(s.n)}</h3>
-    <p>${esc(s.d)}</p>
-    <div class="row">
-      <a href="https://www.google.com/maps?q=${s.q}" target="_blank" rel="noopener"><svg><use href="#pin"/></svg> Cómo llegar</a>
-      <a href="${wa(`Hola Servi-Repuestos, quisiera consultar existencias en la sucursal ${s.n}.`)}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Consultar existencias</a>
-    </div>
-  </div>`).join("");
-
-// contacto
-document.querySelectorAll("[data-wa]").forEach(a=>a.href = wa(a.dataset.wa));
-if(CONFIG.telefono){ $("#telLink").href="tel:"+CONFIG.telefono.replace(/[^\d+]/g,""); $("#telText").textContent=CONFIG.telefono; } else $("#telLink").remove();
-if(CONFIG.whatsapp && !/^5020+$/.test(CONFIG.whatsapp)) $("#waText").textContent = CONFIG.whatsapp.replace(/^502(\d{4})(\d{4})$/,"$1-$2");
-const SOC = {
-  facebook:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3Z"/></svg>',
-  instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>',
-  tiktok:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v2.6c-1.4.1-2.6-.3-3.9-1.1v5.6c0 6.9-7.6 9.1-10.6 4.1-2-3.2-.8-8.9 5.6-9.1v2.7c-.5.1-1 .2-1.4.4-1.4.5-2.2 1.4-2 3 .4 3.1 6.1 4 5.6-2V3h2.8Z"/></svg>'};
-$("#social").innerHTML = Object.entries(CONFIG.redes).filter(([k,v])=>v).map(([k,v])=>`<a href="${v}" target="_blank" rel="noopener" aria-label="${k}">${SOC[k]}</a>`).join("");
-
-// cotizador
-$("#qMarca").innerHTML = `<option value="">Seleccionar</option>` + MARCAS.map(m=>`<option>${m}</option>`).join("") + `<option>Otra</option>`;
-const y = new Date().getFullYear()+1;
-$("#qAnio").innerHTML = `<option value="">Seleccionar</option>` + Array.from({length:40},(_,i)=>`<option>${y-i}</option>`).join("");
-$("#qSuc").innerHTML = `<option value="">La más cercana</option>` + SUCURSALES.map(s=>`<option>${s.n}</option>`).join("");
-function pickBrand(m){ $("#qMarca").value = m; setTimeout(()=>$("#qModelo").focus({preventScroll:true}),600); }
-$("#qform").addEventListener("submit", e=>{
-  e.preventDefault();
-  const v = id => $(id).value.trim();
-  let ok = true;
-  [["#qMarca"],["#qModelo"],["#qAnio"],["#qRep"]].forEach(([id])=>{ const bad=!v(id); $(id).closest(".field").classList.toggle("bad",bad); if(bad) ok=false; });
-  if(!ok){ document.querySelector(".field.bad input, .field.bad select").focus(); return; }
-  const lines = ["Hola Servi-Repuestos 👋 Quisiera cotizar un repuesto.","",
-    `*Vehículo:* ${v("#qMarca")} ${v("#qModelo")} ${v("#qAnio")}${v("#qMotor")?" · "+v("#qMotor"):""}`,
-    `*Repuesto:* ${v("#qRep")}`,
-    v("#qParte")?`*No. de parte / detalle:* ${v("#qParte")}`:"",
-    v("#qSuc")?`*Sucursal:* ${v("#qSuc")}`:"",
-    v("#qNombre")?`*Nombre:* ${v("#qNombre")}`:"",
-    "","¿Me confirman disponibilidad y precio? ¡Gracias!"].filter((l,i,a)=>!(l==="" && a[i-1]===""));
-  window.open(wa(lines.join("\n")),"_blank","noopener");
-});
-document.querySelectorAll("#qform input,#qform select").forEach(el=>el.addEventListener("input",()=>el.closest(".field").classList.remove("bad")));
-
-// ===== banner =====
-const track = $("#track"), slider = $(".slider");
-const slides = [...track.children];
-const DUR = 5500; let cur = 0, timer;
-slider.style.setProperty("--dur", DUR+"ms");
-$("#dots").innerHTML = slides.map((_,i)=>`<button aria-label="Ir a diapositiva ${i+1}"></button>`).join("");
-const dots = [...$("#dots").children];
-dots.forEach((d,i)=>d.onclick=()=>go(i,true));
-function go(i, user){
-  cur = (i + slides.length) % slides.length;
-  track.style.transform = `translateX(-${cur*100}%)`;
-  dots.forEach((d,k)=>{ d.classList.remove("on"); if(k===cur){ void d.offsetWidth; d.classList.add("on"); } });
-  restart();
-}
-function restart(){ clearTimeout(timer); if(!slider.classList.contains("paused")) timer = setTimeout(()=>go(cur+1), DUR); }
-slider.addEventListener("mouseenter",()=>{ slider.classList.add("paused"); clearTimeout(timer); });
-slider.addEventListener("mouseleave",()=>{ slider.classList.remove("paused"); go(cur); });
-document.addEventListener("visibilitychange",()=>{ if(document.hidden) clearTimeout(timer); else restart(); });
-let sx=null; track.addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});
-track.addEventListener("touchend",e=>{ if(sx===null) return; const dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>45) go(cur+(dx<0?1:-1),true); sx=null; });
-go(0);
-
-// ui
-function drawer(o){ $("#drawer").classList.toggle("open",o); document.body.style.overflow=o?"hidden":""; }
-$("#yr").textContent = new Date().getFullYear();
-const io = new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target);} }),{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-const fl=$(".wa-float"); const onS=()=>fl.classList.toggle("show", scrollY > window.innerHeight*0.9); addEventListener("scroll",onS,{passive:true}); onS();
-</script>
 </body>
 </html>
