@@ -65,3 +65,28 @@ document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 const fl = $(".wa-float");
 const onS = () => fl.classList.toggle("show", scrollY > window.innerHeight * 0.7);
 addEventListener("scroll", onS, { passive: true }); onS();
+
+// Banners de imágenes por categoría (página de repuestos)
+document.querySelectorAll(".mini").forEach((m, idx) => {
+  const tr = m.querySelector(".mtrack"), n = tr.children.length, dots = m.querySelector(".mdots");
+  if (n < 2) return;
+  let c = 0, t;
+  dots.innerHTML = Array.from({ length: n }, (_, i) => `<button aria-label="Imagen ${i + 1}"></button>`).join("");
+  const ds = [...dots.children];
+  const go = i => { c = (i + n) % n; tr.style.transform = `translateX(-${c * 100}%)`; ds.forEach((d, k) => d.classList.toggle("on", k === c)); clearTimeout(t); t = setTimeout(() => go(c + 1), 3500); };
+  ds.forEach((d, i) => d.onclick = () => go(i));
+  m.addEventListener("mouseenter", () => clearTimeout(t));
+  m.addEventListener("mouseleave", () => go(c));
+  let sx = null;
+  m.addEventListener("touchstart", e => sx = e.touches[0].clientX, { passive: true });
+  m.addEventListener("touchend", e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) go(c + (dx < 0 ? 1 : -1)); sx = null; });
+  ds[0].classList.add("on");
+  t = setTimeout(() => go(1), 3500 + idx * 400);
+});
+
+// Menú de categorías: resalta la categoría visible
+const cn = document.querySelectorAll(".catnav a");
+if (cn.length) {
+  const ob = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) cn.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll(".rcat").forEach(s => ob.observe(s));
+}

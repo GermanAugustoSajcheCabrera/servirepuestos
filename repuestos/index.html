@@ -49,7 +49,7 @@
       <a href="../nosotros/">Nosotros</a>
       <a href="../#sucursales">Sucursales</a>
     </nav>
-    <a class="btn btn-red head-cta" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar</a>
+    <a class="btn btn-wa head-cta" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar</a>
     <button class="menu-btn" aria-label="Abrir menú" onclick="drawer(true)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
   </div>
   <div class="stripes" aria-hidden="true"><i></i><i></i></div>
@@ -71,57 +71,111 @@
   <div class="wrap">
     <p class="crumbs"><a href="../">Inicio</a> › Repuestos</p>
     <h1>Repuestos para <span class="hl">tu vehículo</span></h1>
-    <p>Elige una categoría y cotiza directo con un asesor por WhatsApp.</p>
+    <p>Elige una categoría, mira lo que tenemos y cotiza directo con un asesor por WhatsApp.</p>
   </div>
   <div class="stripes" aria-hidden="true"><i></i><i></i></div>
 </section>
-<section>
+<nav class="catnav"><div class="wrap"><a href="#frenos">Frenos</a><a href="#suspension">Suspensión</a><a href="#direccion">Dirección</a><a href="#motor">Motor</a><a href="#transmision">Transmisión</a><a href="#clutch">Clutch</a><a href="#electrico">Sistema eléctrico</a><a href="#encendido">Encendido</a></div></nav>
+<section class="rcat" id="frenos">
   <div class="wrap">
-    <div class="head reveal"><div><span class="kicker">Catálogo</span><h2>Categorías de <span class="hl">repuestos</span></h2></div><p class="lead">Toca una categoría para cotizar. Si no ves lo que buscas, pregúntanos: lo conseguimos.</p></div>
-    <div class="cats">
-      <a class="cat reveal" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de frenos para mi vehículo." target="_blank" rel="noopener">
-        <img src="../img/frenos.webp" alt="Repuestos de frenos en Guatemala" loading="lazy">
-        <h3>Frenos</h3><p>Pastillas, discos, calipers, líquido de frenos</p>
-        <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-      </a>
-      <a class="cat reveal" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de suspensión para mi vehículo." target="_blank" rel="noopener">
-        <img src="../img/suspension.webp" alt="Repuestos de suspensión en Guatemala" loading="lazy">
-        <h3>Suspensión</h3><p>Amortiguadores, resortes, bujes, rótulas</p>
-        <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-      </a>
-      <a class="cat reveal" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de dirección para mi vehículo." target="_blank" rel="noopener">
-        <img src="../img/direccion.webp" alt="Repuestos de dirección en Guatemala" loading="lazy">
-        <h3>Dirección</h3><p>Cremalleras, terminales, bombas, rótulas</p>
-        <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-      </a>
-      <a class="cat reveal" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de motor para mi vehículo." target="_blank" rel="noopener">
-        <img src="../img/motor.webp" alt="Repuestos de motor en Guatemala" loading="lazy">
-        <h3>Motor</h3><p>Pistones, anillos, válvulas, sellos, bomba de aceite</p>
-        <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-      </a>
-      <a class="cat reveal" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de transmisión para mi vehículo." target="_blank" rel="noopener">
-        <img src="../img/transmision.webp" alt="Repuestos de transmisión en Guatemala" loading="lazy">
-        <h3>Transmisión</h3><p>Sincronizadores, engranajes, retenes, sellos</p>
-        <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-      </a>
-      <a class="cat reveal" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de clutch para mi vehículo." target="_blank" rel="noopener">
-        <img src="../img/clutch.webp" alt="Repuestos de clutch en Guatemala" loading="lazy">
-        <h3>Clutch</h3><p>Discos, platos, collarines, cables</p>
-        <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-      </a>
-      <a class="cat reveal" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de sistema eléctrico para mi vehículo." target="_blank" rel="noopener">
-        <img src="../img/electrico.webp" alt="Repuestos de sistema eléctrico en Guatemala" loading="lazy">
-        <h3>Sistema eléctrico</h3><p>Baterías, alternadores, starters, sensores</p>
-        <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-      </a>
-      <a class="cat reveal" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de encendido para mi vehículo." target="_blank" rel="noopener">
-        <img src="../img/encendido.webp" alt="Repuestos de encendido en Guatemala" loading="lazy">
-        <h3>Encendido</h3><p>Bujías, cables, bobinas, distribuidores</p>
-        <span class="go"><svg><use href="#wa"/></svg> Cotizar</span>
-      </a>
+    <div class="rtxt reveal">
+      <span class="num">01</span>
+      <h2>Frenos</h2>
+      <p class="lead">Pastillas, discos, calipers, líquido de frenos.</p>
+      <div class="ptags"><span>Pastillas</span><span>Discos</span><span>Calipers</span><span>Líquido de frenos</span></div>
+      <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de frenos para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar frenos</a>
     </div>
-    <h3 class="sub-h reveal">Otras líneas</h3>
-    <div class="chips reveal"><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de enfriamiento." target="_blank" rel="noopener">Enfriamiento</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de filtros." target="_blank" rel="noopener">Filtros</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de rodamientos." target="_blank" rel="noopener">Rodamientos</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de retenedores." target="_blank" rel="noopener">Retenedores</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de lubricantes." target="_blank" rel="noopener">Lubricantes</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de accesorios." target="_blank" rel="noopener">Accesorios</a></div>
+    <div class="reveal"><div class="mini"><div class="mtrack"><figure class="ms"><img src="../img/frenos.webp" alt="Discos y calipers — Frenos" loading="lazy"><figcaption>Discos y calipers</figcaption></figure><figure class="ms prod"><img src="../img/p-pastillas.webp" alt="Pastillas de freno — Frenos" loading="lazy"><figcaption>Pastillas de freno</figcaption></figure></div><div class="mdots"></div></div></div>
+  </div>
+</section>
+<section class="rcat flip" id="suspension">
+  <div class="wrap">
+    <div class="rtxt reveal">
+      <span class="num">02</span>
+      <h2>Suspensión</h2>
+      <p class="lead">Amortiguadores, resortes, bujes, rótulas.</p>
+      <div class="ptags"><span>Amortiguadores</span><span>Resortes</span><span>Bujes</span><span>Rótulas</span></div>
+      <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de suspensión para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar suspensión</a>
+    </div>
+    <div class="reveal"><div class="mini"><div class="mtrack"><figure class="ms"><img src="../img/suspension.webp" alt="Amortiguadores y resortes — Suspensión" loading="lazy"><figcaption>Amortiguadores y resortes</figcaption></figure><figure class="ms prod"><img src="../img/p-amortiguador.webp" alt="Amortiguadores — Suspensión" loading="lazy"><figcaption>Amortiguadores</figcaption></figure><figure class="ms prod"><img src="../img/promo-bujes-rogue.jpg" alt="Bujes de puente Nissan Rogue 2008–2018 — Suspensión" loading="lazy"><figcaption>Bujes de puente Nissan Rogue 2008–2018</figcaption></figure></div><div class="mdots"></div></div></div>
+  </div>
+</section>
+<section class="rcat" id="direccion">
+  <div class="wrap">
+    <div class="rtxt reveal">
+      <span class="num">03</span>
+      <h2>Dirección</h2>
+      <p class="lead">Cremalleras, terminales, bombas, rótulas.</p>
+      <div class="ptags"><span>Cremalleras</span><span>Terminales</span><span>Bombas</span><span>Rótulas</span></div>
+      <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de dirección para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar dirección</a>
+    </div>
+    <div class="reveal"><div class="mini"><div class="mtrack"><figure class="ms"><img src="../img/direccion.webp" alt="Cremalleras y terminales — Dirección" loading="lazy"><figcaption>Cremalleras y terminales</figcaption></figure></div><div class="mdots"></div></div></div>
+  </div>
+</section>
+<section class="rcat flip" id="motor">
+  <div class="wrap">
+    <div class="rtxt reveal">
+      <span class="num">04</span>
+      <h2>Motor</h2>
+      <p class="lead">Pistones, anillos, válvulas, sellos, bomba de aceite.</p>
+      <div class="ptags"><span>Pistones</span><span>Anillos</span><span>Válvulas</span><span>Sellos</span><span>Bomba de aceite</span></div>
+      <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de motor para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar motor</a>
+    </div>
+    <div class="reveal"><div class="mini"><div class="mtrack"><figure class="ms"><img src="../img/motor.webp" alt="Partes de motor — Motor" loading="lazy"><figcaption>Partes de motor</figcaption></figure><figure class="ms prod"><img src="../img/p-filtro.webp" alt="Filtros de aceite — Motor" loading="lazy"><figcaption>Filtros de aceite</figcaption></figure><figure class="ms prod"><img src="../img/p-termostato.webp" alt="Termostatos — Motor" loading="lazy"><figcaption>Termostatos</figcaption></figure></div><div class="mdots"></div></div></div>
+  </div>
+</section>
+<section class="rcat" id="transmision">
+  <div class="wrap">
+    <div class="rtxt reveal">
+      <span class="num">05</span>
+      <h2>Transmisión</h2>
+      <p class="lead">Sincronizadores, engranajes, retenes, sellos.</p>
+      <div class="ptags"><span>Sincronizadores</span><span>Engranajes</span><span>Retenes</span><span>Sellos</span></div>
+      <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de transmisión para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar transmisión</a>
+    </div>
+    <div class="reveal"><div class="mini"><div class="mtrack"><figure class="ms"><img src="../img/transmision.webp" alt="Engranajes y sincronizadores — Transmisión" loading="lazy"><figcaption>Engranajes y sincronizadores</figcaption></figure><figure class="ms prod"><img src="../img/p-rodamiento.webp" alt="Rodamientos — Transmisión" loading="lazy"><figcaption>Rodamientos</figcaption></figure></div><div class="mdots"></div></div></div>
+  </div>
+</section>
+<section class="rcat flip" id="clutch">
+  <div class="wrap">
+    <div class="rtxt reveal">
+      <span class="num">06</span>
+      <h2>Clutch</h2>
+      <p class="lead">Discos, platos, collarines, cables.</p>
+      <div class="ptags"><span>Discos</span><span>Platos</span><span>Collarines</span><span>Cables</span></div>
+      <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de clutch para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar clutch</a>
+    </div>
+    <div class="reveal"><div class="mini"><div class="mtrack"><figure class="ms"><img src="../img/clutch.webp" alt="Kits de clutch — Clutch" loading="lazy"><figcaption>Kits de clutch</figcaption></figure><figure class="ms prod"><img src="../img/p-clutch.webp" alt="Discos y platos de clutch — Clutch" loading="lazy"><figcaption>Discos y platos de clutch</figcaption></figure></div><div class="mdots"></div></div></div>
+  </div>
+</section>
+<section class="rcat" id="electrico">
+  <div class="wrap">
+    <div class="rtxt reveal">
+      <span class="num">07</span>
+      <h2>Sistema eléctrico</h2>
+      <p class="lead">Baterías, alternadores, starters, sensores.</p>
+      <div class="ptags"><span>Baterías</span><span>Alternadores</span><span>Starters</span><span>Sensores</span></div>
+      <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de sistema eléctrico para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar sistema eléctrico</a>
+    </div>
+    <div class="reveal"><div class="mini"><div class="mtrack"><figure class="ms"><img src="../img/electrico.webp" alt="Alternadores y starters — Sistema eléctrico" loading="lazy"><figcaption>Alternadores y starters</figcaption></figure><figure class="ms prod"><img src="../img/p-bateria.webp" alt="Baterías — Sistema eléctrico" loading="lazy"><figcaption>Baterías</figcaption></figure></div><div class="mdots"></div></div></div>
+  </div>
+</section>
+<section class="rcat flip" id="encendido">
+  <div class="wrap">
+    <div class="rtxt reveal">
+      <span class="num">08</span>
+      <h2>Encendido</h2>
+      <p class="lead">Bujías, cables, bobinas, distribuidores.</p>
+      <div class="ptags"><span>Bujías</span><span>Cables</span><span>Bobinas</span><span>Distribuidores</span></div>
+      <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de encendido para mi vehículo." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar encendido</a>
+    </div>
+    <div class="reveal"><div class="mini"><div class="mtrack"><figure class="ms"><img src="../img/encendido.webp" alt="Bujías y bobinas — Encendido" loading="lazy"><figcaption>Bujías y bobinas</figcaption></figure><figure class="ms prod"><img src="../img/p-bujias.webp" alt="Bujías — Encendido" loading="lazy"><figcaption>Bujías</figcaption></figure></div><div class="mdots"></div></div></div>
+  </div>
+</section>
+<section class="otras">
+  <div class="wrap">
+    <h3 class="sub-h reveal" style="margin-top:0">Otras líneas</h3>
+    <div class="chips reveal"><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de enfriamiento." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Enfriamiento</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de filtros." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Filtros</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de rodamientos." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Rodamientos</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de retenedores." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Retenedores</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de lubricantes." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Lubricantes</a><a data-wa="Hola Servi-Repuestos, quisiera cotizar repuestos de accesorios." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Accesorios</a></div>
     <div class="brands reveal" style="margin-top:50px"><h3>Trabajamos repuestos para</h3><div class="brand-row"><span>Toyota</span><span>Honda</span><span>Nissan</span><span>Mazda</span><span>Hyundai</span><span>Kia</span><span>Mitsubishi</span><span>Ford</span><span>Chevrolet</span><span>Volkswagen</span><span>Suzuki</span><span>Isuzu</span></div></div>
   </div>
 </section><section class="cta-band">
