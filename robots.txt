@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://servirepuestos.com.gt/sitemap.xml

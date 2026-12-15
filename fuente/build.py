@@ -4,7 +4,10 @@ import pathlib, html
 SRC = pathlib.Path(__file__).resolve().parent
 OUT = SRC.parent  # la raíz del repo es lo que publica GitHub Pages
 # Ruta base del sitio: '/servirepuestos/' mientras se usa el enlace de github.io; '/' con el dominio propio
-BASE = '/servirepuestos/'
+BASE = '/'
+SITE = 'https://servirepuestos.com.gt'
+SCHEMA = ''
+RUTAS = {'Inicio': '/', 'Repuestos': '/repuestos/', 'Promociones': '/promociones/', 'Nosotros': '/nosotros/'}
 esc = html.escape
 
 # ======================= DATOS =======================
@@ -72,6 +75,31 @@ def nav_links(r, active):
         out.append(f'<a href="{url}"{cls}>{label}</a>')
     return '\n      '.join(out)
 
+def _schema():
+    import json
+    tel = lambda t: '+502-' + t
+    data = {
+        "@context": "https://schema.org",
+        "@type": "AutoPartsStore",
+        "name": "Servi-Repuestos, S.A.",
+        "slogan": "Nuestro servicio hace la diferencia",
+        "url": SITE + "/",
+        "logo": SITE + "/img/logo-white.png",
+        "image": SITE + "/img/og-image.jpg",
+        "telephone": tel(SUCURSALES[0][2][0]),
+        "areaServed": "Guatemala",
+        "openingHours": ["Mo-Fr 08:00-17:00", "Sa 08:00-13:00"],
+        "sameAs": ["https://www.facebook.com/share/1A8jEdq4pQ/", "https://www.tiktok.com/@servirepuestos39"],
+        "department": [{
+            "@type": "AutoPartsStore",
+            "name": "Servi-Repuestos " + n,
+            "address": {"@type": "PostalAddress", "streetAddress": d, "addressCountry": "GT"},
+            "telephone": tel(ts[0]),
+            "openingHours": ["Mo-Fr 08:00-17:00", "Sa 08:00-13:00"],
+        } for n, d, ts in SUCURSALES],
+    }
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>'
+
 def page(r, active, title, desc, body, extra_js=''):
     return f'''<!DOCTYPE html>
 <html lang="es">
@@ -85,6 +113,11 @@ def page(r, active, title, desc, body, extra_js=''):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_GT">
+<meta property="og:site_name" content="Servi-Repuestos, S.A.">
+<meta property="og:image" content="{SITE}/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+{f'<link rel="canonical" href="{SITE}{RUTAS[active]}">' + chr(10) + f'<meta property="og:url" content="{SITE}{RUTAS[active]}">' if active in RUTAS else ''}
+{SCHEMA if active == 'Inicio' else ''}
 <link rel="icon" href="{r}img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -312,6 +345,8 @@ def slider_html():
 </section>'''
 
 def build():
+    global SCHEMA
+    SCHEMA = _schema()
     (OUT / 'css').mkdir(exist_ok=True); (OUT / 'js').mkdir(exist_ok=True)
     (OUT / 'css' / 'site.css').write_text((SRC / 'site.css').read_text())
     (OUT / 'js' / 'site.js').write_text((SRC / 'site.js').read_text())
@@ -428,6 +463,11 @@ def build():
     # ---- 404
     r4 = BASE
     nf = page_hero('', 'Página no encontrada', 'Esta página <span class="hl">no existe</span>', 'Es posible que el enlace haya cambiado.', 'hero.webp', 'right center').replace('src="img/', f'src="{r4}img/').replace('href="./"', f'href="{r4}"') + cta_band('¿Buscas un repuesto?', 'Escríbenos y te ayudamos.')
+    from datetime import date
+    hoy = date.today().isoformat()
+    (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITE}{u}</loc><lastmod>{hoy}</lastmod></url>\n' for u in RUTAS.values()) + '</urlset>\n')
+    (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+    (OUT / 'CNAME').write_text(SITE.split('//')[1] + '\n')
     (OUT / '404.html').write_text(page(r4, '', 'Página no encontrada | Servi-Repuestos, S.A.', 'La página que buscas no existe.', nf).replace('<meta name="theme-color"', '<meta name="robots" content="noindex">\n<meta name="theme-color"'))
 
 build()
