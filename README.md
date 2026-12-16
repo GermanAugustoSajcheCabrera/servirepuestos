@@ -4,9 +4,9 @@ Sitio estático de **Servi-Repuestos, S.A.** (repuestos automotrices, Guatemala)
 
 | | |
 |---|---|
-| Demo actual | https://germanaugustosajchecabrera.github.io/servirepuestos/ |
+| Sitio | https://servirepuestos.com.gt |
 | Dominio | `servirepuestos.com.gt`: registrado en registro.gt (www.gt), vence el 15-dic-2027 |
-| DNS | Cloudflare (plan Free); los servidores NS se configuran en registro.gt |
+| DNS | Cloudflare (plan Free, cuenta sajchecabrera@gmail.com) · NS: bayan / stephane.ns.cloudflare.com, asignados en registro.gt el 16-dic-2026 |
 | Titular del dominio | SERVI REPUESTOS S A · contacto administrativo y técnico: German Sajche |
 | Cliente | Sebastián Pineda |
 | WhatsApp de cotizaciones | +502 4158-3903 |
@@ -50,9 +50,12 @@ git add -A && git commit -m "Descripción del cambio" && git push
 
 GitHub Pages publica automáticamente en 1 o 2 minutos.
 
-## Cambio al dominio propio (pendiente)
+## Dominio y DNS
 
-1. Agregar `servirepuestos.com.gt` en Cloudflare y poner sus 2 servidores NS en www.gt (Procedimientos → Cambio de Datos).
-2. En Cloudflare, crear 4 registros `A` para `@` apuntando a `185.199.108.153`, `185.199.109.153`, `185.199.110.153` y `185.199.111.153`, y un `CNAME` para `www` apuntando a `germanaugustosajchecabrera.github.io`. Todos en modo **DNS only** (nube gris).
-3. En `fuente/build.py`, cambiar `BASE = '/'`, regenerar y crear el archivo `CNAME` con `servirepuestos.com.gt`.
-4. En Settings → Pages del repo, poner el dominio propio y activar **Enforce HTTPS**.
+- **Cloudflare, modo DNS only (nube gris):**
+  - 4 registros `A` para `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - `CNAME` para `www` → `germanaugustosajchecabrera.github.io`
+  - `TXT` de verificación de Google Search Console
+- **Archivo `CNAME`:** lo genera `fuente/build.py` a partir de `SITE`. No lo borres.
+- **Cambio de servidores DNS en registro.gt:** se pide por correo a admin@cctld.gt desde sajchecabrera@gmail.com.
+- **HTTPS:** activado en Settings → Pages (Enforce HTTPS).
