@@ -19,6 +19,11 @@ SUCURSALES = [
   ("Metaterminal", "Centro Comercial Metaterminal, Local 9, Zona 18, Guatemala", ["4878-8092", "5553-6670", "3004-0825"]),
   ("Atanasio", "Centro Comercial Plaza Atanasio, Local 149, Zona 12, Guatemala", ["5626-9076", "3599-4745", "3004-2597"]),
 ]
+# Foto de fachada de cada sucursal (img/sucursales/)
+FOTOS_SUCURSAL = {
+  "Petapa Central": "petapa-central.webp", "El Castaño": "el-castano.webp", "Aguilar Batres": "aguilar-batres.webp",
+  "Calle Martí": "calle-marti.webp", "Metaterminal": "metaterminal.webp", "Atanasio": "atanasio.webp",
+}
 CATEGORIAS = [
   ("Frenos", "Pastillas, discos, calipers, líquido de frenos", "frenos"),
   ("Suspensión", "Amortiguadores, resortes, bujes, rótulas", "suspension"),
@@ -95,6 +100,7 @@ def _schema():
             "name": "Servi-Repuestos " + n,
             "address": {"@type": "PostalAddress", "streetAddress": d, "addressCountry": "GT"},
             "telephone": tel(ts[0]),
+            **({"image": SITE + "/img/sucursales/" + FOTOS_SUCURSAL[n]} if n in FOTOS_SUCURSAL else {}),
             "openingHours": ["Mo-Fr 08:00-17:00", "Sa 08:00-13:00"],
         } for n, d, ts in SUCURSALES],
     }
@@ -194,11 +200,12 @@ def page_hero(r, kicker, title, sub, img, pos='center'):
   <div class="stripes" aria-hidden="true"><i></i><i></i></div>
 </section>'''
 
-def sucursales_html():
+def sucursales_html(r=''):
     from urllib.parse import quote_plus
     def tels(ts): return ''.join(f'<a href="tel:+502{t.replace("-","")}">{t}</a>' for t in ts)
     cards = ''.join(f'''
       <div class="br reveal">
+        {f'<a class="br-foto" href="{r}img/sucursales/{FOTOS_SUCURSAL[n]}" target="_blank" rel="noopener"><img src="{r}img/sucursales/{FOTOS_SUCURSAL[n]}" alt="Fachada de Servi-Repuestos {esc(n)}" loading="lazy" width="800" height="1067"></a>' if n in FOTOS_SUCURSAL else ''}
         <h3><svg><use href="#pin"/></svg> {esc(n)}</h3>
         <p>{esc(d)}</p>
         <p class="tels"><svg><use href="#phone"/></svg> {tels(ts)}</p>

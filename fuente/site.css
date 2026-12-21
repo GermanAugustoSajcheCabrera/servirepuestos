@@ -349,3 +349,9 @@ a.btn[data-wa]:hover,.btn-wa:hover{background:#1DB954!important}
 .otras{padding:70px 0}
 @media (max-width:1060px){.rcat .wrap,.rcat.flip .wrap{grid-template-columns:1fr;gap:28px}.rcat.flip .wrap>:first-child{order:0}}
 @media (max-width:640px){.catnav{top:73px}.rcat{padding:54px 0}.rcat .num{font-size:44px}.ms figcaption{font-size:18px;padding:30px 16px 20px}.ms.prod img{padding:18px 18px 56px}.rcat .btn{width:100%}}
+
+/* foto de fachada de cada sucursal */
+.br{overflow:hidden}
+.br-foto{display:block;margin:-22px -22px 6px;aspect-ratio:4/3;overflow:hidden;background:var(--navy)}
+.br-foto img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:transform .6s}
+.br:hover .br-foto img{transform:scale(1.05)}
