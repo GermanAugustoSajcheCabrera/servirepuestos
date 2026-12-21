@@ -14,7 +14,7 @@ esc = html.escape
 SUCURSALES = [
   ("Petapa Central", "Avenida Petapa 4-29 Zona 12, Guatemala", ["2307-0107", "4158-3903", "3180-4485", "5553-6690"]),
   ("El Castaño", "Calzada San Juan, Centro Comercial El Castaño, Local 35, Zona 3 de Mixco", ["5491-3916", "5862-5915", "5553-5530"]),
-  ("Aguilar Batres", "Calzada Aguilar Batres 26-39 Zona 12, Guatemala", ["4290-0927", "3003-8887", "3003-8188"]),
+  ("Aguilar Batres", "Calzada Aguilar Batres 26-39 Zona 12, Guatemala", ["4290-0927", "3003-8887", "3003-9188"]),
   ("Calle Martí", "Calle Martí 12-58 Zona 2, Guatemala", ["5374-0817", "3003-2322", "3003-5434"]),
   ("Metaterminal", "Centro Comercial Metaterminal, Local 9, Zona 18, Guatemala", ["4878-8092", "5553-6670", "3004-0825"]),
   ("Atanasio", "Centro Comercial Plaza Atanasio, Local 149, Zona 12, Guatemala", ["5626-9076", "3599-4745", "3004-2597"]),
