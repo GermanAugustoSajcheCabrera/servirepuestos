@@ -3,114 +3,133 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Página no encontrada | Servi-Repuestos, S.A.</title>
-<meta name="description" content="La página que buscas no existe.">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#03265E">
-<meta property="og:title" content="Página no encontrada | Servi-Repuestos, S.A.">
-<meta property="og:description" content="La página que buscas no existe.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_GT">
-<meta property="og:site_name" content="Servi-Repuestos, S.A.">
+<title>Servi-Repuestos, S.A. | Sitio en actualización</title>
+<meta name="description" content="Estamos actualizando nuestro sitio. Cotiza tus repuestos por WhatsApp al 4158-3903.">
+<link rel="canonical" href="https://servirepuestos.com.gt/">
+<meta property="og:title" content="Servi-Repuestos, S.A.">
+<meta property="og:description" content="Estamos actualizando nuestro sitio. Cotiza tus repuestos por WhatsApp.">
 <meta property="og:image" content="https://servirepuestos.com.gt/img/og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
-
-
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#03265E;--navy2:#021B45;--blue:#0450A0;--blue2:#0A63C2;--sky:#71BAFF;--red:#E31B1B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#021B45}
+body{font-family:Inter,system-ui,sans-serif;color:#fff;background:radial-gradient(circle at 70% 30%,#0A4C9E 0%,var(--navy) 45%,var(--navy2) 100%);min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden}
+.stripes{display:flex;flex-direction:column;gap:3px;height:12px}.stripes i{flex:1;background:var(--red)}.stripes i+i{background:var(--blue2)}
+header{padding:22px 24px;display:flex;justify-content:center}
+header img{height:52px;width:auto}
+main{flex:1;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;max-width:1150px;margin:0 auto;padding:20px 24px 40px;width:100%}
+.tag{display:inline-block;background:var(--red);font-family:Oswald,sans-serif;font-weight:600;letter-spacing:.12em;font-size:14px;padding:6px 14px;transform:skewX(-14deg);margin-bottom:18px}
+.tag span{display:inline-block;transform:skewX(14deg)}
+h1{font-family:Oswald,sans-serif;font-style:italic;text-transform:uppercase;font-size:clamp(40px,6vw,68px);line-height:1;margin-bottom:16px}
+h1 em{color:var(--red);font-style:italic}
+p.lead{color:#D5E2F5;font-size:18px;max-width:480px;margin-bottom:28px;line-height:1.55}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:18px 28px;border-radius:10px;font-size:15px;transition:.2s;box-shadow:0 14px 30px -14px rgba(0,0,0,.6)}
+.btn:hover{background:#1DB954;transform:translateY(-2px)}
+.btn svg{width:22px;height:22px}
+.info{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 22px;color:#BFD0EA;font-size:14px}
+.info b{color:#fff}
+.info a{color:#fff;text-decoration:none;border-bottom:1px dashed rgba(255,255,255,.4)}
+.scene{width:100%;max-width:520px;justify-self:center}
+.scene svg{width:100%;height:auto;overflow:visible}
+footer{text-align:center;color:#8FA6CC;font-size:13px;padding:0 20px 22px}
+/* animaciones */
+.wrench{transform-origin:392px 238px;animation:turn 1.1s ease-in-out infinite alternate}
+@keyframes turn{from{transform:rotate(-18deg)}to{transform:rotate(16deg)}}
+.spark{animation:spark 1.1s ease-in-out infinite}
+.spark:nth-of-type(2){animation-delay:.25s}.spark:nth-of-type(3){animation-delay:.5s}
+@keyframes spark{0%,60%,100%{opacity:0}70%{opacity:1}}
+.gear{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+.gear.rev{animation-direction:reverse;animation-duration:4s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.car{animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-3px)}}
+.bar{animation:load 2.6s ease-in-out infinite}
+@keyframes load{0%{width:8%}60%{width:86%}100%{width:8%}}
+@media (max-width:820px){main{grid-template-columns:1fr;text-align:center;gap:10px;padding-top:0}.scene{order:-1;max-width:380px}p.lead{margin-left:auto;margin-right:auto}.info{justify-content:center}.btn{width:100%;justify-content:center}header img{height:42px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.32l-.35-.2-3.57.93.96-3.48-.23-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.44-9.44 9.44Zm8.04-17.48A11.3 11.3 0 0 0 12.04.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.95 1.52 5.67L.58 23.62l6.03-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.26 0 11.36-5.1 11.36-11.36 0-3.03-1.18-5.89-3.33-8.03Z"/></symbol>
-  <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
-  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 7 7L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
-  <symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
-  <symbol id="check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 16v-4l2-5h14l2 5v4"/><path d="M3 16h18v2H3z"/><circle cx="7" cy="18.5" r="1.5"/><circle cx="17" cy="18.5" r="1.5"/><path d="M5 12h14"/></g></symbol>
-  <symbol id="gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></g></symbol>
-  <symbol id="camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
-  <symbol id="chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></g></symbol>
-</svg>
-<div class="topbar">
-  <div class="wrap">
-    <div class="items">
-      <span><svg><use href="#check"/></svg> Repuestos para las principales marcas</span>
-      <span><svg><use href="#check"/></svg> Asesoría para encontrar la pieza correcta</span>
-      <span><svg><use href="#pin"/></svg> 6 sucursales en Guatemala</span>
-    </div>
-    <span><svg><use href="#clock"/></svg> Lun – Vie 8:00 a 17:00 · Sáb 8:00 a 13:00</span>
-  </div>
-</div>
-<header>
-  <div class="wrap">
-    <a href="/" class="brand" aria-label="Servi-Repuestos, S.A. — inicio"><img src="/img/logo-white.png" alt="Servi-Repuestos, S.A. — Nuestro servicio hace la diferencia"></a>
-    <nav class="main">
-      <a href="/">Inicio</a>
-      <a href="/repuestos/">Repuestos</a>
-      <a href="/promociones/">Promociones</a>
-      <a href="/nosotros/">Nosotros</a>
-      <a href="/#sucursales">Sucursales</a>
-    </nav>
-    <a class="btn btn-wa head-cta" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar</a>
-    <button class="menu-btn" aria-label="Abrir menú" onclick="drawer(true)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
-  </div>
-  <div class="stripes" aria-hidden="true"><i></i><i></i></div>
-</header>
-<div class="drawer" id="drawer">
-  <div class="top"><img src="/img/logo-white.png" alt="Servi-Repuestos"><button class="menu-btn" style="display:grid;margin:0" aria-label="Cerrar menú" onclick="drawer(false)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-  <nav onclick="drawer(false)">
-      <a href="/">Inicio</a>
-      <a href="/repuestos/">Repuestos</a>
-      <a href="/promociones/">Promociones</a>
-      <a href="/nosotros/">Nosotros</a>
-      <a href="/#sucursales">Sucursales</a>
-  </nav>
-  <a class="btn btn-wa" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar por WhatsApp</a>
-</div>
+<div class="stripes"><i></i><i></i></div>
+<header><img src="/img/logo-white.png" alt="Servi-Repuestos, S.A." width="900" height="235"></header>
 <main>
-<section class="page-hero">
-  <img src="/img/hero.webp" alt="" style="object-position:right center">
-  <div class="wrap">
-    <p class="crumbs"><a href="/">Inicio</a> › Página no encontrada</p>
-    <h1>Esta página <span class="hl">no existe</span></h1>
-    <p>Es posible que el enlace haya cambiado.</p>
-  </div>
-  <div class="stripes" aria-hidden="true"><i></i><i></i></div>
-</section><section class="cta-band">
-  <div class="wrap">
-    <div><h2>¿Buscas un repuesto?</h2><p>Escríbenos y te ayudamos.</p></div>
-    <a class="btn btn-wa big" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> Cotizar por WhatsApp</a>
-  </div>
-</section>
-</main>
-<footer>
-  <div class="stripes" aria-hidden="true"><i></i><i></i></div>
-  <div class="wrap">
-    <div class="f-grid">
-      <div>
-        <img src="/img/logo-white.png" alt="Servi-Repuestos, S.A.">
-        <p>Repuestos automotrices para las principales marcas de vehículos en Guatemala. Nuestro servicio hace la diferencia.</p>
-        <div class="social" id="social"></div>
-      </div>
-      <div><h4>Navegación</h4><nav>
-      <a href="/">Inicio</a>
-      <a href="/repuestos/">Repuestos</a>
-      <a href="/promociones/">Promociones</a>
-      <a href="/nosotros/">Nosotros</a>
-      <a href="/#sucursales">Sucursales</a>
-      </nav></div>
-      <div><h4>Horario</h4><p>Lunes a viernes<br>8:00 a 17:00</p><p style="margin-top:8px">Sábado<br>8:00 a 13:00</p>
-        <a class="btn btn-wa" style="margin-top:18px" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener"><svg><use href="#wa"/></svg> WhatsApp</a></div>
+  <div>
+    <div class="tag"><span>SITIO EN ACTUALIZACIÓN</span></div>
+    <h1>Estamos dándole <em>mantenimiento</em> a nuestro sitio</h1>
+    <p class="lead">Muy pronto estaremos de vuelta con todo nuestro catálogo. Mientras tanto, seguimos atendiéndote en nuestras sucursales y por WhatsApp.</p>
+    <a class="btn" href="https://wa.me/50241583903?text=Hola%20Servi-Repuestos%2C%20quisiera%20cotizar%20un%20repuesto." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7 13.6 13.6 0 0 1-5.2-4.6c-.4-.5-.9-1.6-.9-2.7s.6-1.7.8-1.9c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>
+      Cotizar por WhatsApp
+    </a>
+    <div class="info">
+      <span>WhatsApp: <b>4158-3903</b></span>
+      <span>PBX: <a href="tel:+50223070107">2307-0107</a></span>
+      <span>Lun – Vie <b>8:00 a 17:00</b> · Sáb <b>8:00 a 13:00</b></span>
     </div>
-    <div class="f-bottom"><span>© <span id="yr"></span> Servi-Repuestos, S.A. Todos los derechos reservados.</span><span>Guatemala</span></div>
   </div>
-</footer>
-<a class="wa-float" data-wa="Hola Servi-Repuestos, quisiera cotizar un repuesto." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg><use href="#wa"/></svg><span>Cotizar</span></a>
-<script src="/js/site.js"></script>
 
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 520 360">
+      <defs>
+        <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E31B1B"/><stop offset="1" stop-color="#A80F0F"/></linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFE0FF"/><stop offset="1" stop-color="#71BAFF"/></linearGradient>
+      </defs>
+      <!-- engranes de fondo -->
+      <g fill="none" stroke="rgba(113,186,255,.28)" stroke-width="10">
+        <g class="gear"><circle cx="430" cy="70" r="38"/><path d="M430 22v-12M430 118v12M382 70h-12M478 70h12M396 36l-8-8M464 104l8 8M464 36l8-8M396 104l-8 8" stroke-linecap="round"/></g>
+        <g class="gear rev"><circle cx="360" cy="38" r="20"/><path d="M360 12v-8M360 64v8M334 38h-8M386 38h8" stroke-linecap="round"/></g>
+      </g>
+      <!-- piso -->
+      <rect x="10" y="300" width="500" height="6" rx="3" fill="rgba(255,255,255,.18)"/>
+      <!-- gato hidráulico -->
+      <g>
+        <rect x="128" y="286" width="70" height="14" rx="4" fill="#FFC61A"/>
+        <rect x="150" y="262" width="26" height="26" rx="3" fill="#E0A800"/>
+        <rect x="157" y="246" width="12" height="18" fill="#9AA7BD"/>
+        <line x1="190" y1="292" x2="236" y2="270" stroke="#FFC61A" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- carro (levantado del lado izquierdo) -->
+      <g class="car">
+        <g transform="rotate(6 380 268)">
+          <path d="M70 238c0-14 8-24 22-27l52-10 42-40c8-8 18-12 30-12h108c12 0 22 5 29 14l34 38 56 8c16 2 27 14 27 30v14c0 8-6 14-14 14H84c-8 0-14-6-14-14Z" fill="url(#body)"/>
+          <path d="M196 196l30-30c5-5 11-7 18-7h46v37Z" fill="url(#glass)"/>
+          <path d="M302 159h40c7 0 13 3 17 8l26 29h-83Z" fill="url(#glass)"/>
+          <rect x="74" y="226" width="380" height="6" fill="#fff" opacity=".9"/>
+          <rect x="74" y="234" width="380" height="4" fill="#71BAFF" opacity=".9"/>
+          <rect x="420" y="218" width="18" height="8" rx="3" fill="#FFE27A"/>
+          <rect x="76" y="220" width="14" height="8" rx="3" fill="#FF8A8A"/>
+          <!-- capó abierto -->
+          <path d="M386 205l66 10 6-6-62-34Z" fill="#B51212" opacity=".95"/>
+          <!-- rueda trasera puesta -->
+          <g><circle cx="380" cy="268" r="30" fill="#1B1F2A"/><circle cx="380" cy="268" r="14" fill="#9AA7BD"/><circle cx="380" cy="268" r="5" fill="#1B1F2A"/></g>
+          <!-- espacio de rueda delantera (quitada) -->
+          <circle cx="150" cy="262" r="30" fill="#021B45" opacity=".85"/>
+        </g>
+      </g>
+      <!-- llanta apoyada en el piso -->
+      <g transform="translate(66 270)"><ellipse cx="0" cy="0" rx="12" ry="30" fill="#1B1F2A"/><ellipse cx="0" cy="0" rx="5" ry="14" fill="#9AA7BD"/></g>
+      <!-- llave girando junto al capó -->
+      <g class="wrench">
+        <path d="M392 238l58-58" stroke="#DCE6F5" stroke-width="12" stroke-linecap="round"/>
+        <path d="M452 168a16 16 0 1 0 10 10l-10 2-4-6 4-6Z" fill="#DCE6F5"/>
+      </g>
+      <!-- chispas -->
+      <g fill="#FFC61A">
+        <circle class="spark" cx="404" cy="222" r="4"/>
+        <circle class="spark" cx="418" cy="230" r="3"/>
+        <circle class="spark" cx="396" cy="210" r="3"/>
+      </g>
+      <!-- barra de progreso -->
+      <rect x="110" y="326" width="300" height="10" rx="5" fill="rgba(255,255,255,.15)"/>
+      <rect class="bar" x="110" y="326" width="40" height="10" rx="5" fill="#E31B1B"/>
+    </svg>
+  </div>
+</main>
+<footer>© <span id="y"></span> Servi-Repuestos, S.A. · Nuestro servicio hace la diferencia</footer>
+<div class="stripes"><i></i><i></i></div>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
 </body>
 </html>
